@@ -1,0 +1,40 @@
+# Environment Variables
+
+# Google Sheets Configuration
+GOOGLE_SERVICE_ACCOUNT_JSON='{
+  "type": "service_account",
+  "project_id": "",
+  "private_key_id": "",
+  "private_key": "",
+  "client_email": "",
+  "client_id": "",
+  "auth_uri": "",
+  "token_uri": "",
+  "auth_provider_x509_cert_url": "",
+  "client_x509_cert_url": "",
+  "universe_domain": ""
+}'
+GOOGLE_SHEETS_CONFIG_BEE_ID=""
+GOOGLE_SHEETS_ACTIVITY_SPREADSHEET_NAME=""
+
+# Slack Configuration
+SLACK_BOT_TOKEN=""
+
+# UiPath Configuration
+# UIPATH_CREDENTIALS and UIPATH_QUEUE_ID should be defined for each account bot.
+
+UIPATH_CREDENTIALS='[{
+  "client_id": "",
+  "client_secret": "",
+  "scope": "",
+  "organization_id": "",
+  "organization_name": "",
+  "folder_name": "",
+  "bot1": {
+    "uipath_queue": ""
+  },
+  "bot2": {
+    "uipath_queue": "",
+    "folder_name": ""
+  }
+}]'
